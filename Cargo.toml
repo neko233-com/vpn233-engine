@@ -1,0 +1,15 @@
+[package]
+name = "vpn233-engine"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "VPN233 proxy engine, built on clash-lib"
+
+[[bin]]
+name = "vpn233-engine"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+clash-lib = { git = "https://github.com/Watfaq/clash-rs", tag = "v0.12.0", package = "clash-lib" }
